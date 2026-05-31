@@ -1,0 +1,349 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Mouse",
+      "sku": "SKU-WM001",
+      "price": 899,
+      "quantity": 50
+    },
+    {
+      "id": 2,
+      "name": "Mechanical Keyboard",
+      "sku": "SKU-KB002",
+      "price": 2499,
+      "quantity": 40
+    },
+    {
+      "id": 3,
+      "name": "27\" Monitor",
+      "sku": "SKU-MN003",
+      "price": 18999,
+      "quantity": 2
+    },
+    {
+      "id": 4,
+      "name": "USB-C Hub",
+      "sku": "SKU-HB004",
+      "price": 1299,
+      "quantity": 30
+    },
+    {
+      "id": 5,
+      "name": "Laptop Stand",
+      "sku": "SKU-LS005",
+      "price": 1499,
+      "quantity": 60
+    },
+    {
+      "id": 6,
+      "name": "Webcam HD",
+      "sku": "SKU-WC006",
+      "price": 2999,
+      "quantity": 25
+    },
+    {
+      "id": 7,
+      "name": "Noise Cancelling Headphones",
+      "sku": "SKU-NH007",
+      "price": 4999,
+      "quantity": 20
+    },
+    {
+      "id": 8,
+      "name": "External SSD 1TB",
+      "sku": "SKU-ES008",
+      "price": 6999,
+      "quantity": 18
+    },
+    {
+      "id": 9,
+      "name": "HDMI Cable 2m",
+      "sku": "SKU-HC009",
+      "price": 399,
+      "quantity": 100
+    },
+    {
+      "id": 10,
+      "name": "Desk Lamp LED",
+      "sku": "SKU-DL010",
+      "price": 799,
+      "quantity": 40
+    },
+    {
+      "id": 11,
+      "name": "Bluetooth Speaker",
+      "sku": "SKU-BS011",
+      "price": 1999,
+      "quantity": 35
+    },
+    {
+      "id": 12,
+      "name": "Mouse Pad XL",
+      "sku": "SKU-MP012",
+      "price": 599,
+      "quantity": 75
+    },
+    {
+      "id": 13,
+      "name": "Power Bank 20000mAh",
+      "sku": "SKU-PB013",
+      "price": 1799,
+      "quantity": 4
+    },
+    {
+      "id": 14,
+      "name": "Cooling Pad",
+      "sku": "SKU-CP014",
+      "price": 1199,
+      "quantity": 8
+    },
+    {
+      "id": 15,
+      "name": "USB Flash Drive 64GB",
+      "sku": "SKU-FD015",
+      "price": 499,
+      "quantity": 5
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "full_name": "Arjun Sharma",
+      "email": "arjun.sharma@gmail.com",
+      "phone": "9876543210"
+    },
+    {
+      "id": 2,
+      "full_name": "Priya Patel",
+      "email": "priya.patel@gmail.com",
+      "phone": "9845123456"
+    },
+    {
+      "id": 3,
+      "full_name": "Rahul Mehta",
+      "email": "rahul.mehta@outlook.com",
+      "phone": "9731245678"
+    },
+    {
+      "id": 4,
+      "full_name": "Sneha Reddy",
+      "email": "sneha.reddy@gmail.com",
+      "phone": "9654321987"
+    },
+    {
+      "id": 5,
+      "full_name": "Vikram Singh",
+      "email": "vikram.singh@yahoo.com",
+      "phone": "9512345678"
+    },
+    {
+      "id": 6,
+      "full_name": "Anjali Nair",
+      "email": "anjali.nair@gmail.com",
+      "phone": "9423156789"
+    },
+    {
+      "id": 7,
+      "full_name": "Karthik Iyer",
+      "email": "karthik.iyer@gmail.com",
+      "phone": "9387654321"
+    },
+    {
+      "id": 8,
+      "full_name": "Divya Joshi",
+      "email": "divya.joshi@outlook.com",
+      "phone": "9276543210"
+    },
+    {
+      "id": 9,
+      "full_name": "Rohan Gupta",
+      "email": "rohan.gupta@gmail.com",
+      "phone": "9165432109"
+    },
+    {
+      "id": 10,
+      "full_name": "Meera Krishnan",
+      "email": "meera.krishnan@gmail.com",
+      "phone": "9054321876"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "customer_id": 1,
+      "total_amount": 1798,
+      "created_at": "2026-05-30T10:00:00.000Z",
+      "items": [
+        {
+          "id": 1,
+          "order_id": 1,
+          "product_id": 1,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "customer_id": 2,
+      "total_amount": 3098,
+      "created_at": "2026-05-30T11:30:00.000Z",
+      "items": [
+        {
+          "id": 2,
+          "order_id": 2,
+          "product_id": 2,
+          "quantity": 1
+        },
+        {
+          "id": 3,
+          "order_id": 2,
+          "product_id": 12,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "customer_id": 3,
+      "total_amount": 18999,
+      "created_at": "2026-05-30T14:15:00.000Z",
+      "items": [
+        {
+          "id": 4,
+          "order_id": 3,
+          "product_id": 3,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "customer_id": 4,
+      "total_amount": 3795,
+      "created_at": "2026-05-30T16:45:00.000Z",
+      "items": [
+        {
+          "id": 5,
+          "order_id": 4,
+          "product_id": 4,
+          "quantity": 2
+        },
+        {
+          "id": 6,
+          "order_id": 4,
+          "product_id": 9,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "customer_id": 5,
+      "total_amount": 4999,
+      "created_at": "2026-05-31T08:20:00.000Z",
+      "items": [
+        {
+          "id": 7,
+          "order_id": 5,
+          "product_id": 7,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "customer_id": 6,
+      "total_amount": 13998,
+      "created_at": "2026-05-31T09:10:00.000Z",
+      "items": [
+        {
+          "id": 8,
+          "order_id": 6,
+          "product_id": 8,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "customer_id": 7,
+      "total_amount": 4498,
+      "created_at": "2026-05-31T11:00:00.000Z",
+      "items": [
+        {
+          "id": 9,
+          "order_id": 7,
+          "product_id": 6,
+          "quantity": 1
+        },
+        {
+          "id": 10,
+          "order_id": 7,
+          "product_id": 5,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "customer_id": 8,
+      "total_amount": 2798,
+      "created_at": "2026-05-31T12:35:00.000Z",
+      "items": [
+        {
+          "id": 11,
+          "order_id": 8,
+          "product_id": 11,
+          "quantity": 1
+        },
+        {
+          "id": 12,
+          "order_id": 8,
+          "product_id": 10,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "customer_id": 9,
+      "total_amount": 2797,
+      "created_at": "2026-05-31T13:15:00.000Z",
+      "items": [
+        {
+          "id": 13,
+          "order_id": 9,
+          "product_id": 13,
+          "quantity": 1
+        },
+        {
+          "id": 14,
+          "order_id": 9,
+          "product_id": 15,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "customer_id": 10,
+      "total_amount": 2499,
+      "created_at": "2026-05-31T14:40:00.000Z",
+      "items": [
+        {
+          "id": 15,
+          "order_id": 10,
+          "product_id": 2,
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "nextIds": {
+    "products": 16,
+    "customers": 11,
+    "orders": 11,
+    "orderItems": 16
+  }
+}

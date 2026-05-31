@@ -1,0 +1,19 @@
+# Docker Ignore pattern list
+node_modules
+dist
+build
+.git
+.github
+venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.db
+.env
+.dev
+.DS_Store
+.ipynb_checkpoints
+*.sqlite
+database.sqlite
+db.json

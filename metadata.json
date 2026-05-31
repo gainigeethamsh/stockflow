@@ -1,0 +1,6 @@
+{
+  "name": "Inventory and Order Management System",
+  "description": "A containerized full-stack Inventory and Order Management System mapping Products, Customers, Orders and a live stock depletion dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
